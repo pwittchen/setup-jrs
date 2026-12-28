@@ -1,6 +1,6 @@
 # setup-jrs
 
-Set up [jrs](https://getjrs.dev), a fast JVM build tool written in Rust, in your
+Set up [jrs](https://wittchen.io/p/jrs/), a fast JVM build tool written in Rust, in your
 GitHub Actions workflows.
 
 The action downloads a prebuilt jrs from the
